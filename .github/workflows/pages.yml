@@ -21,7 +21,7 @@ jobs:
       - name: Unpack site
         run: |
           mkdir _site
-          unzip -q PGA_Website_Hosting_Package_Dec2026.zip -d _site
+          for z in site_*.zip; do unzip -oq "$z" -d _site; done
           echo "parkeradvisory.org" > _site/CNAME
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
