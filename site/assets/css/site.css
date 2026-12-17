@@ -948,3 +948,5 @@ footer .fmap{flex:1 0 100%}
 section.lateststrip{padding:0}
 
 .reqcard{display:block}.reqcard h3{margin:0 0 8px}.reqcard .reqbtns{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 8px}
+
+.mosaic figure:nth-child(9):last-child{grid-column:span 2}
