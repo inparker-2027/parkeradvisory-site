@@ -15,10 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack site
+      - name: Copy site
         run: |
           mkdir _site
-          for z in site_*.zip; do unzip -oq "$z" -d _site; done
+          cp -R site/. _site/
           echo "parkeradvisory.org" > _site/CNAME
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
