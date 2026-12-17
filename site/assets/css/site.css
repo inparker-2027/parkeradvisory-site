@@ -525,7 +525,7 @@ h1,h2,h3{font-weight:400}
 .paths span{color:var(--ink-2)!important}
 .paths a{color:var(--ink)!important;background:transparent!important;border-color:var(--rule)!important}
 .paths a:hover{border-color:var(--ink)!important}
-@media (max-width:860px){.hero3 .wrap{grid-template-columns:1fr}.hero3 .herofig{order:-1}.hero3 .herofig img{min-height:220px;max-height:300px}}
+@media (max-width:860px){.hero3 .wrap{grid-template-columns:1fr}.hero3 .herofig{order:2}.hero3 .herofig img{min-height:200px;max-height:260px}}
 /* stats: quiet, hairline separated */
 .stats{background:var(--ground)!important;color:var(--ink);border-bottom:1px solid var(--rule)}
 .stats .wrap>div{border-left:1px solid var(--rule);padding-left:16px}
