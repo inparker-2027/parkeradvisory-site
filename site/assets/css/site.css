@@ -516,7 +516,7 @@ h1,h2,h3{font-weight:400}
 .hero3 .htext{min-width:0}
 .hero3 .herofig img{width:100%;flex:1;min-height:360px;max-height:620px;object-fit:cover;border-radius:2px;filter:saturate(.88)}
 .hero3 .herofig figcaption{font:11px var(--mono);color:var(--ink-2);margin-top:8px}
-.hero3 h1{color:var(--ink)!important;text-shadow:none!important;font-weight:400;font-size:clamp(36px,4.6vw,58px);max-width:15ch}
+.hero3 h1{color:var(--ink)!important;text-shadow:none!important;font-weight:400;font-size:clamp(36px,4.6vw,58px);max-width:17ch;text-wrap:balance}
 .hero3 .lede{color:var(--ink-2)!important;max-width:52ch}
 .hero3 .eyebrow{color:var(--shu)!important}
 .hero-note{color:var(--ink-2)!important}
