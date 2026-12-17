@@ -107,4 +107,4 @@ document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#
 </script>
 <script>(function(){function reveal(id){var el=document.getElementById(id);if(!el)return false;var chain=[],p=el;while(p){if(p.getAttribute&&p.getAttribute('role')==='tabpanel')chain.unshift(p);p=p.parentElement;}chain.forEach(function(pn){if(!pn.classList.contains('active')){var t=document.querySelector('[role=tab][aria-controls="'+pn.id+'"]');if(t)t.click();}});el.scrollIntoView();return true;}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href').slice(1);if(id&&reveal(id)){e.preventDefault();history.replaceState(null,'','#'+id);}});
-window.addEventListener('load',function(){if(location.hash.length>1)reveal(decodeURIComponent(location.hash.slice(1)));});})();</script></body></html>
+window.addEventListener('load',function(){if(location.hash.length>1)reveal(decodeURIComponent(location.hash.slice(1)));});})();</script><script defer src="../assets/js/insights-hub.js"></script></body></html>
