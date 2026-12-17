@@ -73,9 +73,9 @@
         fig.appendChild(hint);
         map.addSource('pga', { type: 'geojson', data: geo, promoteId: 'k' });
         map.addLayer({ id: 'pga-fill', type: 'fill', source: 'pga',
-          paint: { 'fill-color': accent, 'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.55, 0.32] } });
+          paint: { 'fill-color': accent, 'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.75, 0.5] } });
         map.addLayer({ id: 'pga-line', type: 'line', source: 'pga',
-          paint: { 'line-color': accent, 'line-width': 0.8 } });
+          paint: { 'line-color': accent, 'line-width': 1 } });
         var pts = { type: 'FeatureCollection', features: D.points.map(function (p) {
           return { type: 'Feature', properties: { n: p.n, k: p.k }, geometry: { type: 'Point', coordinates: p.c } };
         }) };
