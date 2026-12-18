@@ -950,3 +950,14 @@ section.lateststrip{padding:0}
 .reqcard{display:block}.reqcard h3{margin:0 0 8px}.reqcard .reqbtns{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 8px}
 
 .mosaic figure:nth-child(9):last-child{grid-column:span 2}
+
+/* Quieter labels (Dec 2026): headings stand alone; audience lines and captions in plain small type */
+.sec-head{grid-template-columns:1fr}
+.sec-head .label{display:none}
+#reach .label{border-left:0;padding-left:0;font-family:var(--sans);font-size:14px;letter-spacing:0;text-transform:none;font-weight:600}
+.eyebrow,.hero3 .eyebrow,.product .k,.pillar .k,.mlat .k,.band .k,.team .k,.join .k,.doc .k,.cstudy .tag{font-family:var(--sans)!important;font-size:13.5px!important;letter-spacing:0!important;text-transform:none!important;font-weight:600;color:var(--ink-2)!important}
+.mapviewer figcaption,.photo figcaption,.pimg figcaption,.banner-cap,figure figcaption{font-family:var(--sans);font-size:13px;font-style:italic;color:var(--ink-2)}
+.gallery figcaption{font-family:var(--sans);font-style:italic}
+.trust span.l,.stustrip .pk,.studhero .pk{font:600 13.5px var(--sans)!important;letter-spacing:0!important;text-transform:none!important;color:var(--ink-2)!important}
+.hero3 .herofig figcaption{font:italic 13px var(--sans)}
+.assure,.product .meta{font-family:var(--sans)!important;font-size:13.5px!important;letter-spacing:0}
