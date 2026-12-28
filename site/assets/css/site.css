@@ -833,7 +833,7 @@ a.wsample:hover b{text-decoration:underline}
 .sector{background:var(--surface,#fff);padding:20px 20px 18px;display:flex;flex-direction:column;gap:8px}
 .sector h3{font:500 19px/1.25 var(--serif);margin:0}
 .sector p{margin:0;font-size:14.5px;line-height:1.5;color:var(--ink-2)}
-.sector .sclient{margin-top:auto;font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--brass)}
+.sector .sclient{margin-top:auto;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--brass)}
 @media (max-width:1000px){.sectorgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.sectorgrid{grid-template-columns:1fr}}
 a.rss{display:inline-block;margin-left:6px;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--brass)}
@@ -932,7 +932,6 @@ footer .fmap{flex:1 0 100%}
 .taitem .taproof{font-size:13.5px;color:var(--ink-2)}
 .taitem .taproof b{color:var(--ink);font-weight:600}
 @media (max-width:700px){.tagrid{grid-template-columns:minmax(0,1fr)}}
-.sectorgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
 #multilateral .bandsplit{grid-template-columns:minmax(0,1fr)}
 #multilateral .bandfig{max-width:560px}
 
